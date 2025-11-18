@@ -5,7 +5,7 @@
   "scripts": {
     "start": "node server.js",
     "sass:watch": "sass src/scss/main.scss public/css/main.css",
-    "sass:build": "sass src/scss/main.scss public/css/main.css --style=comperssed"
+    "sass:build": "sass src/scss/main.scss public/css/main.css --style=compressed"
   },
   "keywords": [],
   "author": "",

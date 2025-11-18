@@ -1,0 +1,29 @@
+@use '../util' as u;
+
+html{
+    font-size: 16px;
+}
+
+body{
+    font-family: u.$font-base;
+    line-height: 1.5;
+    background-color: var(--clr-bg, #fff);
+    color: var(--clr-text, #020617);
+    transition:
+        background-color var(--transition-theme, 200ms ease),
+        color var(--transition-theme, 200ms ease);
+}
+
+h1, h2, h3, h4{
+    font-family: u.$font-header;
+    color: var(--clr-text);
+}
+
+a{
+    color: var(--clr-primary);
+    text-decoration: none;
+}
+
+a:hover{
+    text-decoration: underline;
+}

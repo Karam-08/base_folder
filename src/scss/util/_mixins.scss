@@ -20,3 +20,9 @@
     font-size: f.rem($size);
     margin: 0 0 v.$space-xs 0;
 }
+
+@mixin surface{
+    border-radius: v.$radius-lg;
+    box-shadow: v.$shadow-soft;
+    background-color: var(--clr-surface);
+}
