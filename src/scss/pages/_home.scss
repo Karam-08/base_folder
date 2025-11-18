@@ -1,0 +1,53 @@
+@use '../util' as u;
+
+.hero {
+  @include u.contained;
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: u.$space-xl;
+  padding-block: u.$space-2xl u.$space-xl;
+}
+
+.hero__content {
+  display: flex;
+  flex-direction: column;
+  gap: u.$space-md;
+}
+
+.hero__title {
+  @include u.heading(32);
+}
+
+.hero__subtitle {
+  color: var(--clr-muted);
+  font-size: 1rem;
+  max-width: 36rem;
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: u.$space-sm;
+}
+
+.hero__preview {
+  align-self: center;
+}
+
+.features {
+  padding-bottom: u.$space-2xl;
+}
+
+@media (max-width: 800px) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero__preview {
+    order: -1;
+  }
+
+  .navbar__links {
+    display: none;
+  }
+}

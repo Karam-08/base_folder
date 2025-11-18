@@ -1,0 +1,26 @@
+@use '../util' as u;
+
+.pill-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.pill {
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  border: 1px solid transparent;
+}
+
+.pill--primary {
+  background-color: color-mix(in srgb, var(--clr-primary) 10%, transparent);
+  color: var(--clr-primary);
+  border-color: color-mix(in srgb, var(--clr-primary) 50%, transparent);
+}
+
+.pill--outline {
+  background-color: transparent;
+  border-color: var(--clr-border-subtle);
+  color: var(--clr-muted);
+}

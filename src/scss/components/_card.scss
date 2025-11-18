@@ -1,0 +1,27 @@
+@use '../util' as u;
+@use '../themes/defaultTheme' as theme;
+
+.card {
+  @include u.surface;
+  padding: u.$space-lg;
+  border: 1px solid var(--clr-border-subtle);
+}
+
+.card--accent {
+  border-color: theme.$clr-accent;
+}
+
+.card__title {
+  @include u.heading(22);
+}
+
+.card__body {
+  color: var(--clr-muted);
+  font-size: 0.95rem;
+  margin: 0 0 u.$space-md;
+}
+
+// Example using Sass theme variable alias like in the prompt
+.question {
+  border: 2px solid theme.$clr-grey-special;
+}

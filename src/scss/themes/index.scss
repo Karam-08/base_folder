@@ -1,0 +1,38 @@
+@use '../util' as u;
+@use 'defaultTheme' as light;
+@use 'darkTheme' as dark;
+
+// Global transition token
+:root {
+  --transition-theme: 200ms ease;
+}
+
+// Light theme (default)
+.theme-default {
+  background-color: light.$clr-background;
+  color: light.$clr-text;
+
+  --clr-bg: light.$clr-background;
+  --clr-surface: light.$clr-surface;
+  --clr-text: light.$clr-text;
+  --clr-primary: light.$clr-primary;
+  --clr-primary-dark: light.$clr-primary-dark;
+  --clr-accent: light.$clr-accent;
+  --clr-muted: light.$clr-muted;
+  --clr-border-subtle: light.$clr-border-subtle;
+}
+
+// Dark theme
+.theme-dark {
+  background-color: dark.$clr-background;
+  color: dark.$clr-text;
+
+  --clr-bg: dark.$clr-background;
+  --clr-surface: dark.$clr-surface;
+  --clr-text: dark.$clr-text;
+  --clr-primary: dark.$clr-primary;
+  --clr-primary-dark: dark.$clr-primary-dark;
+  --clr-accent: dark.$clr-accent;
+  --clr-muted: dark.$clr-muted;
+  --clr-border-subtle: dark.$clr-border-subtle;
+}

@@ -1,0 +1,13 @@
+@use '../util' as u;
+
+// Default (light) theme variables exposed as a Sass module
+$clr-primary: u.$clr-primary;
+$clr-primary-dark: u.$clr-primary-dark;
+$clr-accent: u.$clr-accent;
+
+$clr-background: u.$clr-light;
+$clr-surface: #ffffff;
+$clr-text: #020617;
+$clr-grey-special: u.$clr-grey;
+$clr-muted: #6b7280;
+$clr-border-subtle: rgba(15, 23, 42, 0.08);

@@ -1,0 +1,20 @@
+{
+  "name": "base_folder",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "sass:watch": "sass src/scss/main.scss public/css/main.css",
+    "sass:build": "sass src/scss/main.scss public/css/main.css --style=comperssed"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "sass": "^1.94.0"
+  }
+}

@@ -1,0 +1,12 @@
+@use '../util' as u;
+
+.layout-grid {
+  @include u.contained;
+  display: grid;
+  gap: u.$space-lg;
+  margin-block: u.$space-xl;
+}
+
+.layout-grid--3cols {
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
